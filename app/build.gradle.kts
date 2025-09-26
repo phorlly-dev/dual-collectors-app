@@ -19,10 +19,10 @@ android {
 
     signingConfigs {
         create("release") {
-            storeFile = file(project.property("MYAPP_UPLOAD_STORE_FILE") as String)
-            storePassword = project.property("MYAPP_UPLOAD_STORE_PASSWORD") as String
-            keyAlias = project.property("MYAPP_UPLOAD_KEY_ALIAS") as String
-            keyPassword = project.property("MYAPP_UPLOAD_KEY_PASSWORD") as String
+            storeFile = file(project.property("store_file") as String)
+            storePassword = project.property("store_password") as String
+            keyAlias = project.property("key_alias") as String
+            keyPassword = project.property("key_password") as String
         }
     }
 
